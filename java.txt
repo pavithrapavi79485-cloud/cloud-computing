@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <h1 class="title">Hello World!</h1>
+      <p id="currentTime"></p>
+      <p id="paragraph1">Paragraph writing examples show what well-structured writing looks like across different styles and formats. This article covers paragraph structure, topic sentences, supporting details, conclusions, and common mistakes to avoid. You'll gain the skills to write clear, focused paragraphs with confidence.
+      <p id="paragraph2">When you want to write a paragraph, most of the time you should start off by coming up with an idea. After you have your idea or topic, you can start thinking about different things you can do to expand upon that idea </p>
+      <p id="paragraph3">The paragraphs that you write must follow a very specific structure. As mentioned before, you have to come up with the topic that you want to write about and then choose a topic sentence.
+<button class="mybutton">click here</button>
+<button class="mybutton">click here</button>
+<button class="mybutton">click here</button>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAVMvHWVYzTbkDPfiH-VoOe1GegBpHYojaEe24chGH0w&s=5" alt="tiger"/>
+</body>
+</html>
